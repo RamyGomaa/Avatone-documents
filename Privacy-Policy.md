@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 28, 2024**
+**Last updated: [date of the kids mode release]**
 
 This Privacy Policy describes Our policies and procedures on the collection, use, and disclosure of Your information when You use the Service. It also informs You about Your privacy rights and how the law protects You.
 
@@ -18,8 +18,8 @@ Words with initial capital letters have meanings defined under the following con
 - **Account**: A unique account created for You to access our Service or parts of our Service.
 - **Affiliate**: An entity that controls, is controlled by, or is under common control with a party, where "control" means ownership of 50% or more of the shares, equity interest, or other securities entitled to vote for election of directors or other managing authority.
 - **Application**: Refers to *Avatone*, the software program provided by the Company.
-- **Company**: Refers to *Avatone Technology*, located in Ottawa, Ontario, Canada.
-- **Country**: Refers to Ontario, Canada.
+- **Company**: Refers to *Avatone Technologies Inc.*, located in Vancouver, British Columbia, Canada.
+- **Country**: Refers to Vancouver, Canada.
 - **Device**: Any device that can access the Service, such as a computer, cellphone, or tablet.
 - **Personal Data**: Information that relates to an identified or identifiable individual.
 - **Service**: Refers to the Application.
@@ -38,6 +38,8 @@ Words with initial capital letters have meanings defined under the following con
 We may ask You to provide certain personally identifiable information, including but not limited to:
 - **Email address**
 - **First and last name**
+- **Username**
+- **Birth month and year**
 - **Usage Data**
 
 #### Usage Data
@@ -104,7 +106,37 @@ We use commercially acceptable means to protect Your data, but no transmission m
 ---
 
 ## Children's Privacy
-We do not knowingly collect Personal Data from anyone under the age of 13. If You are aware Your child has provided data, please contact Us.
+Children under 13 can use Avatone with a parent or guardian's involvement. We ask every new user for their birth month and year. If a user is under 13, their account works in a restricted mode until their 13th birthday.
+
+### How a child's account is set up
+A child signs up with a parent or guardian's email address and a password. The verification code is sent to that email address, so the parent has to provide it. If that email address already has an Avatone account, the child can sign up with a username instead and may give a parent's email address for password resets. We send the parent one email about the new account. We never send marketing to that address.
+
+### What we collect from a child
+- Username and password
+- Birth month and year
+- The parent or guardian's email address
+- The workouts and progress they record (exercises, sets, levels, streaks)
+- Their avatar and in-app items
+- Photos they choose to add to a workout or exercise
+- Their friends list
+- The country they are in, used only for the country and continent leaderboards
+- Technical data needed to run the app: device type, crash reports, a notification token, and purchase records if a subscription is bought
+
+### What we do not collect or allow for a child
+- **No chat.** Children cannot send or receive messages, with friends or in crews.
+- **No crews.** Children cannot create, join or be invited to a crew.
+- **No bio, custom status or routine sharing.**
+- **No precise location.** We do not store a child's IP address, city, region or coordinates. We use their IP address only at the moment of the request, through a location lookup service, to work out their country, and then discard it.
+- **No marketing.** No newsletters, offers or product update emails.
+- **No analytics or advertising tracking.** On a child's device we turn off product analytics, session recording and advertising measurement, including Meta (Facebook).
+
+### What other users can see
+Other users can see a child's username, avatar, level and leaderboard ranking, and can send them a friend request.
+
+### Parents' rights
+A parent or guardian can ask to see the information we hold about their child, ask us to correct or delete it, or ask us to stop collecting it. Email support@avatone.co or reply to the email we sent about the account. The account can also be deleted in the app, in Settings.
+
+If you believe a child under 13 is using Avatone without a parent or guardian's knowledge, contact us at support@avatone.co and we will delete the account.
 
 ---
 
@@ -120,4 +152,4 @@ We may update this Privacy Policy periodically. Updates will be posted on this p
 
 ## Contact Us
 If You have any questions, please contact us:
-- **Email**: [info@avatone.co](mailto:info@avatone.co)
+- **Email**: [support@avatone.co](mailto:support@avatone.co)
