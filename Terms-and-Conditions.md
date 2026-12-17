@@ -1,6 +1,6 @@
 # TERMS OF SERVICE
 
-**Last Updated:** 28/12/2024
+**Last Updated:** [date of the kids mode release]
 
 ---
 
@@ -20,9 +20,11 @@ Any new features, tools, or updates added to the App shall also be subject to th
 
 By agreeing to these Terms, you represent that:
 
-1. You are at least the age of majority in your jurisdiction, or you have the consent of your parent or guardian to use this App if you are a minor.
+1. You are at least the age of majority in your jurisdiction, or you are a minor and your parent or guardian has agreed to these Terms for you. Users under 13 must sign up with a parent or guardian's email address.
 2. You will not use our App for any illegal or unauthorized purposes.
 3. You will comply with all applicable laws and regulations, including copyright and intellectual property laws.
+
+Users under 13 use the App in a restricted mode until their 13th birthday. Chat, crews, profile bios and status, and routine sharing are not available to them. See "Children's Privacy" in our Privacy Policy. A parent or guardian is responsible for a child's use of the App, including any purchases made on the child's account.
 
 Any breach of these Terms may result in immediate suspension or termination of your access to the App.
 
